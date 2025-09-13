@@ -1,0 +1,41 @@
+<div class="cardPrincipal">
+  <h2>Calcular Médias</h2>
+
+  <div style="margin-bottom: 1rem">
+    <input
+      [(ngModel)]="numero1"
+      class="inputPadrao"
+      type="number"
+      placeholder="Informe o primeiro número"
+      style="margin-bottom: 0.5rem"
+    />
+    <input
+      [(ngModel)]="numero2"
+      class="inputPadrao"
+      type="number"
+      placeholder="Informe o segundo número"
+    />
+    <input
+      [(ngModel)]="numero3"
+      class="inputPadrao"
+      type="number"
+      placeholder="Informe o terceiro número"
+    />
+  </div>
+
+  <button class="botaoPadrao" (click)="calcular()">Calcular</button>
+  <br />
+
+  <div
+    *ngIf="mediaSimples !== null"
+    style="margin-top: 1rem; font-weight: bold"
+  >
+    <p>Média Simples: {{ mediaSimples }}</p>
+    <p>Média Ponderada: {{ mediaPonderada }}</p>
+    <p>Soma das Médias: {{ somaDasMedias }}</p>
+    <p>Média das Médias: {{ mediaDasMedias }}</p>
+  </div>
+  <br />
+  <button (click)="voltar()">Voltar</button>
+  <button (click)="refresh()">Calcular Novamente</button>
+</div>

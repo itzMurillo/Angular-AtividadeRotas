@@ -1,0 +1,23 @@
+<div class="cardPrincipal">
+  <h2>Consultar um Produto</h2>
+
+  <div style="margin-bottom: 1rem">
+    <input
+      [(ngModel)]="codigo"
+      class="inputPadrao"
+      type="text"
+      placeholder="Informe o código do produto"
+      style="margin-bottom: 0.5rem"
+    />
+  </div>
+
+  <button class="botaoPadrao" (click)="pesquisar()">Pesquisar</button>
+  <br />
+
+  <div *ngIf="resultado !== null" style="margin-top: 1rem; font-weight: bold">
+    Produto referente ao código: {{ resultado }}
+  </div>
+  <br />
+  <button (click)="voltar()">Voltar</button>
+  <button (click)="refresh()">Novo Código</button>
+</div>

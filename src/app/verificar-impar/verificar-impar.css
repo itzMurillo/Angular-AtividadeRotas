@@ -1,0 +1,23 @@
+.cardPrincipal {
+  max-width: 300px;
+  margin: 2rem auto;
+  padding: 3rem;
+  border: 1px solid #ccc;
+  border-radius: 15px;
+  box-shadow: 0 2px 8px #eee;
+}
+
+.botaoPadrao {
+  width: 100%;
+  padding: 0.5rem;
+  background: green;
+  color: #fff;
+  border: none;
+  border-radius: 15px;
+  max-width: 300px;
+}
+
+.inputPadrao {
+  width: 100%;
+  padding: 0.5rem;
+}

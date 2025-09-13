@@ -1,0 +1,23 @@
+<div class="cardPrincipal">
+  <h2>Verificar se um número é Ímpar</h2>
+
+  <div style="margin-bottom: 1rem">
+    <input
+      [(ngModel)]="numero1"
+      class="inputPadrao"
+      type="number"
+      placeholder="Informe o número a ser verificado"
+      style="margin-bottom: 0.5rem"
+    />
+  </div>
+
+  <button class="botaoPadrao" (click)="calcular()">Calcular</button>
+
+  <br />
+  <div *ngIf="mensagem !== null" style="margin-top: 1rem; font-weight: bold">
+    {{ mensagem }}
+  </div>
+  <br />
+  <button (click)="voltar()">Voltar</button>
+  <button (click)="refresh()">Verificar Novamente</button>
+</div>
